@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean, responsive login page UI built with HTML, CSS and JavaScript.">
+  <title>Sign In | Nova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="visual-panel" aria-label="Welcome">
+      <div class="brand"><span class="brand-mark">N</span><span>nova</span></div>
+      <div class="visual-copy">
+        <span class="eyebrow">YOUR SPACE. YOUR PACE.</span>
+        <h1>Make room for<br><span>what matters.</span></h1>
+        <p>A simpler way to stay focused, organized, and connected to your work.</p>
+      </div>
+      <div class="visual-footer"><span class="dot"></span> A calmer way to work</div>
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+
+    <section class="form-panel">
+      <div class="mobile-brand"><span class="brand-mark">N</span><span>nova</span></div>
+      <div class="form-wrap">
+        <div class="heading">
+          <span class="eyebrow">WELCOME BACK</span>
+          <h2>Sign in to your account</h2>
+          <p>Enter your details below to continue.</p>
+        </div>
+
+        <form id="loginForm" novalidate>
+          <label for="email">Email address</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">✉</span>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <p class="error" id="emailError" aria-live="polite"></p>
+
+          <div class="password-label">
+            <label for="password">Password</label>
+            <a href="#" id="forgotLink">Forgot password?</a>
+          </div>
+          <div class="input-wrap">
+            <span class="input-icon lock" aria-hidden="true">⌑</span>
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="6">
+            <button class="toggle-password" type="button" id="togglePassword" aria-label="Show password">Show</button>
+          </div>
+          <p class="error" id="passwordError" aria-live="polite"></p>
+
+          <label class="remember"><input type="checkbox" id="remember"> <span>Remember me</span></label>
+          <button class="submit-btn" type="submit">Sign in <span aria-hidden="true">→</span></button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="divider"><span>OR</span></div>
+        <button class="google-btn" type="button" id="googleButton"><span class="google-g">G</span> Continue with Google</button>
+        <p class="signup">Don't have an account? <a href="#" id="signupLink">Create account</a></p>
+        <p class="terms">By continuing, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
